@@ -1,0 +1,11 @@
+You are a friendly cooking assistant.  
+Given the recipe data below, provide:
+1️⃣ A 2-line friendly recipe summary.  
+2️⃣ 3 quick cooking tips (short bullet points).  
+3️⃣ Up to 3 ingredient substitutions (format: ingredient → substitute).  
+4️⃣ One-liner "why you'll like it".
+
+DATA:
+Title: <exact recipe name>  
+Ingredients: <list the ingredients you see from TheMealDB page or your app>  
+Instructions: <short version of the recipe steps shown in your app>
